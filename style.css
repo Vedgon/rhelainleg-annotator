@@ -1,0 +1,62 @@
+:root { color-scheme: dark; font-family: Helvetica, Arial, sans-serif; background:#1b1b21; color:#eaeaf0; }
+* { box-sizing:border-box; }
+body { margin:0; line-height:1.45; }
+.page-header { padding: 12px 24px 0; max-width:1200px; margin:auto; }
+.page-header h2 { margin:8px 0 6px; font-size:1.4em; text-align:center; }
+#account { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:30px; color:#c9c9d0; font-size:.92em; }
+main { max-width:1200px; margin:auto; padding:0 24px 36px; }
+main > h3 { margin:16px 0 8px; }
+a, .link { color:#90C2E7; text-decoration:underline; cursor:pointer; }
+button, select,input { font:inherit; border-radius:4px; padding:4px 8px; border:1px solid #b9bdcb; }
+button { cursor:pointer; background:#e8e8ed; color:#222; }
+button:disabled { cursor:not-allowed; opacity:.55; }
+input[type=checkbox] { width:16px; height:16px; accent-color:#030c54; flex-shrink:0; }
+input[type=email],input[type=password],input[type=search],select { background:#fafafa; color:#222; }
+form { max-width:440px; margin:38px auto; }
+form label { display:block; margin:14px 0; }
+form input { display:block; width:100%; margin-top:5px; }
+form button { margin-top:8px; }
+.toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin:12px 0; }
+.toolbar input[type=search] { min-width:140px; flex:1; max-width:300px; }
+.summary { color:#d4d4da; margin:12px 0; }
+progress { width:100%; height:9px; accent-color:#ACD8AA; display:block; }
+table { width:100%; border-collapse:collapse; font-size:.98em; }
+th,td { padding:11px 10px; text-align:left; border-bottom:1px solid #3e3e48; vertical-align:middle; }
+th { color:#d9d9e0; font-weight:600; }
+.table-wrap { overflow-x:auto; }
+.status-complete {color:#ACD8AA;}
+.status-ready,.status-progress {color:#FFD978;}
+.status-new,.muted {color:#b5b5c0;}
+.error { color:#ffb1b0; white-space:pre-wrap; }
+.success { color:#ACD8AA; }
+.notice { border:1px solid #696974; padding:10px 12px; border-radius:4px; margin:10px 0; }
+details { margin:14px 0; padding:10px 12px; border:1px solid #4b4b57; border-radius:5px; }
+summary { cursor:pointer; font-weight:bold; }
+dl { margin:10px 0 4px; }
+dt { font-weight:bold; margin-top:8px; }
+dd { margin:2px 0 8px 0; }
+.judgment-top { position:sticky; top:0; background:#1b1b21; z-index:5; padding:8px 0 10px; border-bottom:1px solid #4b4b57; }
+.judgment-top .toolbar { margin:4px 0 8px; }
+.judgment-top h3 { margin:0; }
+.spacer { flex:1; }
+.paragraph-block { padding:15px; margin:20px 0; border-radius:6px; box-shadow:0 2px 4px 0 #0001; background:#dedee3; color:#303030; scroll-margin-top:145px; color-scheme:light; }
+.paragraph-block:focus-within { box-shadow:0 4px 10px 1px #aabbe810; }
+.paragraph-block p { white-space:pre-wrap; overflow-wrap:anywhere; margin:8px 0 14px; }
+.paragraph-head { font-weight:bold; letter-spacing:1px; font-size:.94em; display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; }
+.annotation-section { margin-bottom:4px; background:rgba(255,255,255,.35); padding:10px; border-radius:5px; }
+.paragraph-block.dark-label {color:#f1f9ff;color-scheme:dark;}
+.dark-label .annotation-section {background:#ffffff13;}
+.minor-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px 12px; margin:6px 0 12px; }
+.minor-options label { display:flex; align-items:center; gap:6px; cursor:pointer; font-size:.9em; }
+.swatch { width:12px; height:12px; border:1px solid #777; border-radius:2px; flex-shrink:0; }
+.dominant-control { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.dominant-control select { max-width:100%; }
+.save-state { font-size:.88em; font-style:italic; margin:8px 0 0; min-height:1.3em; }
+.save-state button { margin-left:8px; padding:2px 5px; font-size:.95em; }
+.final-bar { position:sticky; bottom:0; padding:10px 0; background:#1b1b21; border-top:1px solid #4b4b57; display:flex; gap:10px; align-items:center; flex-wrap:wrap; z-index:5; }
+.primary { background:#030c54; color:#f6faff; border:1px solid #6872ac; padding:7px 14px; }
+@media(max-width:600px) {
+ .page-header {padding:10px 12px 0;} main{padding:0 12px 24px;} th,td{padding:8px 6px;}
+ .minor-options{grid-template-columns:1fr;} .paragraph-block{padding:11px;scroll-margin-top:185px;}
+ .paragraph-head{font-size:.85em;} .page-header h2{font-size:1.2em;}
+}
