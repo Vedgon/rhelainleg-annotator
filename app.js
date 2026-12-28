@@ -94,7 +94,7 @@ function adminPage(rows){
  for(const [id,code] of codes){const tasks=rows.filter(r=>r.annotator_id===id);perUser.append(el("div",`${code}: ${tasks.filter(r=>r.finalized_at).length}/${tasks.length} finalized; ${tasks.reduce((s,r)=>s+Number(r.completed_count),0)}/${tasks.reduce((s,r)=>s+r.paragraph_count,0)} paragraphs annotated`));}
  app.append(perUser);
  const {filters,search,filter}=filterControls();
- const person=select([["","Both annotators"],...codes]);person.setAttribute("aria-label","Annotator");
+ const person=select([["","All annotators"],...codes]);person.setAttribute("aria-label","Annotator");
  filters.prepend(person);filters.append(btn("Refresh",home));app.append(filters);
  const out=el("div",null,"toolbar"), finalOnly=el("input",null);finalOnly.type="checkbox";finalOnly.checked=true;
  const l=el("label","");l.append(finalOnly,document.createTextNode(" Finalized judgments only"));
